@@ -63,7 +63,7 @@ npm run check   # typecheck, unit tests, and esbuild bundle (panel + service)
 
 ```
 package.json             manifest (rail panel + local service)
-icon.svg                 rail icon (ink tile, cream open book, coral bookmark)
+icon.svg                 rail icon (transparent line-art open book + bookmark, mask-ready)
 panel/index.html         panel HTML shell
 panel/main.js            built browser bundle
 service/main.ts          library HTTP service (loopback)
