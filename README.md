@@ -34,9 +34,30 @@ panel (iframe) --serviceRequest(bytes)--> host --> library service (Node, loopba
 
 ## Install in OpenChamber
 
-Folder installs run live from this folder. In OpenChamber:
+### From GitHub
 
-**Settings → Extensions → Add** → paste the absolute path → approve the **service** capability (needed to start the library service):
+1. Open **Settings → Extensions → Add**.
+2. Paste the repository URL and choose **Add**:
+
+```text
+https://github.com/Logan1x/openchamber-book-reader.git
+```
+
+3. Approve the **service** capability (needed to start the library service).
+
+Or click the install link on desktop:
+
+```text
+openchamber://extensions/install?url=https%3A%2F%2Fgithub.com%2FLogan1x%2Fopenchamber-book-reader.git
+```
+
+Git installs self-update from **Settings → Extensions** when the repository's `version` is bumped. The built `panel/main.js` and `service/main.cjs` are kept in the repository, so a plain clone or git install works without building.
+
+### From a local checkout
+
+Folder installs run live from the checkout folder. In OpenChamber:
+
+**Settings → Extensions → Add** → paste the absolute path → approve the **service** capability:
 
 ```
 /home/khushal/openchamber-extensions/book-reader
